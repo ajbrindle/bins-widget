@@ -1,7 +1,23 @@
-# Gradle files
-.gradle/
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the Android Toolchain
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
 build/
-.kotlin/
+/build
+/app/build
+.gradle/
 
 # Local configuration file (sdk path, etc)
 local.properties
@@ -24,6 +40,15 @@ misc.xml
 deploymentTargetDropDown.xml
 render.experimental.xml
 
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+.navigation/
+captures/
+.artifacts/
+
 # Keystore files
 *.jks
 *.keystore
@@ -33,3 +58,11 @@ google-services.json
 
 # Android Profiling
 *.hprof
+# External native build folder
+.externalNativeBuild
+.cxx/
+.DS_Store
+Thumbs.db
+
+# Kotlin / Gradle caches
+.kotlin/
